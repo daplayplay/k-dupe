@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "kdupe",
+  "version": "${version}",
+  "name": "K-DUPE",
+  "description": "Server-authorized item copy test mod.",
+  "authors": ["K-DUPE"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["example.kdupe.KDupeMod"],
+    "client": ["example.kdupe.client.KDupeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4.1",
+    "java": ">=25",
+    "fabric-api": ">=0.170.1"
+  }
+}
